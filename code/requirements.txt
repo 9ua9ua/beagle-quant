@@ -1,0 +1,16 @@
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 机器学习
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# 可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# 其他
+tqdm>=4.65.0  # 进度条
+python-dateutil>=2.8.0  # 日期处理
